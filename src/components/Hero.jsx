@@ -79,7 +79,7 @@ function Hero() {
           <div className="relative bg-white/40 backdrop-blur-3xl rounded-[40px] shadow-2xl p-6 sm:p-8 border border-white/50 overflow-hidden">
             <div className="w-[320px] sm:w-[360px] h-[440px] rounded-3xl bg-gradient-to-b from-cyan-100 via-white to-blue-100 flex items-center justify-center p-4 overflow-hidden">
               <motion.img
-                src="/images/hero/hero.png"
+                src="/images/hero3/hero.png"
                 alt="Alex Pure RO Water Purifier"
                 animate={{ y: [0, -10, 0] }}
                 transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
