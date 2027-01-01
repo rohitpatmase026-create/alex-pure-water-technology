@@ -25,7 +25,7 @@ function Hero() {
           transition={{ duration: 0.8 }}
         >
           <span className="bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-semibold text-sm inline-block">
-            💧 Trusted Water Technology
+            💧 Alex Pure Water Technology • Nagpur
           </span>
 
           <h1 className="mt-8 text-5xl sm:text-6xl lg:text-7xl font-black leading-tight tracking-tight text-slate-900">
@@ -39,15 +39,17 @@ function Hero() {
           </h1>
 
           <p className="mt-6 text-lg text-gray-600 leading-relaxed max-w-xl">
-            Premium Water Purifier Sales, Installation, AMC, Repair & Commercial RO Solutions.
-            Providing Safe, Healthy, and Pure Drinking Water for Homes, Offices, and Industries across Nagpur.
+            Alex Pure RO Systems, Multi-Brand Water Purifier Sales, Installation, AMC, Repair & Commercial RO Solutions across Wanadongri, Hingna & Nagpur.
           </p>
 
           <div className="flex flex-wrap gap-4 mt-10">
-            <button className="bg-blue-600 hover:bg-blue-700 transition-all duration-300 hover:scale-105 text-white px-8 py-4 rounded-full flex items-center gap-3 font-semibold text-lg shadow-lg">
-              Book Service
+            <a
+              href="#products"
+              className="bg-blue-600 hover:bg-blue-700 transition-all duration-300 hover:scale-105 text-white px-8 py-4 rounded-full flex items-center gap-3 font-semibold text-lg shadow-lg"
+            >
+              Explore Products
               <FaArrowRight />
-            </button>
+            </a>
 
             <a
               href="tel:9021843831"
@@ -58,7 +60,7 @@ function Hero() {
             </a>
 
             <a
-              href="https://wa.me/919021843831"
+              href="https://wa.me/919021843831?text=Hi%20Alex%20Pure,%20I%20want%20to%20enquire%20about%20RO%20Water%20Purifier"
               target="_blank"
               rel="noreferrer"
               className="bg-green-500 hover:bg-green-600 transition-all duration-300 hover:scale-105 text-white px-8 py-4 rounded-full flex items-center gap-3 shadow-lg font-semibold"
@@ -69,22 +71,27 @@ function Hero() {
           </div>
         </motion.div>
 
-        {/* RIGHT COLUMN - PRODUCT IMAGE */}
+        {/* RIGHT COLUMN - HERO PRODUCT IMAGE */}
         <motion.div
           initial={{ opacity: 0, y: 80 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           className="relative flex justify-center"
         >
-          <div className="relative bg-white/40 backdrop-blur-3xl rounded-[40px] shadow-2xl p-6 sm:p-8 border border-white/50 overflow-hidden">
-            <div className="w-[320px] sm:w-[360px] h-[440px] rounded-3xl bg-gradient-to-b from-cyan-100 via-white to-blue-100 flex items-center justify-center p-4 overflow-hidden">
+          <div className="relative bg-white/60 backdrop-blur-3xl rounded-[40px] shadow-2xl p-6 sm:p-8 border border-white/70 overflow-hidden">
+            <div className="w-[320px] sm:w-[370px] h-[450px] rounded-3xl bg-gradient-to-b from-cyan-50 via-white to-blue-50 flex flex-col items-center justify-center p-4 overflow-hidden">
               <motion.img
-                src="/images/hero3/hero.png"
-                alt="Alex Pure RO Water Purifier"
-                animate={{ y: [0, -10, 0] }}
+                src="/images/hero.jpg"
+                alt="Alex Pure Metallic Silver RO Water Purifier"
+                animate={{ y: [0, -8, 0] }}
                 transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-                className="w-full h-full object-contain drop-shadow-xl"
+                className="w-full h-[370px] object-contain rounded-2xl drop-shadow-xl"
               />
+              <div className="mt-3 text-center">
+                <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full">
+                  Alex Pure Signature Series • Transparent Tank
+                </span>
+              </div>
             </div>
           </div>
         </motion.div>
@@ -93,8 +100,6 @@ function Hero() {
 
       {/* --- ANIMATED WATER WAVES AT BOTTOM --- */}
       <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-0">
-        
-        {/* Back Wave (Transparent Light Blue Layer) */}
         <motion.div
           className="absolute bottom-0 left-0 w-[200%] h-28 sm:h-36 opacity-50"
           animate={{ x: ["0%", "-50%"] }}
@@ -108,7 +113,6 @@ function Hero() {
           </svg>
         </motion.div>
 
-        {/* Front Wave (Main White Layer) */}
         <motion.div
           className="relative w-[200%] h-24 sm:h-32"
           animate={{ x: ["-50%", "0%"] }}
@@ -121,7 +125,6 @@ function Hero() {
             ></path>
           </svg>
         </motion.div>
-
       </div>
     </section>
   );
