@@ -69,30 +69,22 @@ function Hero() {
           </div>
         </motion.div>
 
-        {/* RIGHT COLUMN */}
+        {/* RIGHT COLUMN - PRODUCT IMAGE */}
         <motion.div
           initial={{ opacity: 0, y: 80 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           className="relative flex justify-center"
         >
-          <div className="relative bg-white/40 backdrop-blur-3xl rounded-[40px] shadow-2xl p-8 border border-white/50 overflow-hidden">
-            <div className="w-[320px] sm:w-[360px] h-[440px] rounded-3xl bg-gradient-to-b from-cyan-100 via-white to-blue-100 flex items-center justify-center p-6">
-              <div className="text-center">
-                <motion.div 
-                  animate={{ y: [0, -12, 0] }}
-                  transition={{ repeat: Infinity, duration: 2.5, ease: "easeInOut" }}
-                  className="text-7xl"
-                >
-                  💧
-                </motion.div>
-                <h2 className="text-2xl font-bold mt-6 text-slate-800">
-                  Premium Water Purifier
-                </h2>
-                <p className="mt-4 text-sm text-gray-600 leading-relaxed">
-                  Coming Soon! Stay tuned for our latest water purification technology that ensures safe and healthy drinking water for your home and office.
-                </p>
-              </div>
+          <div className="relative bg-white/40 backdrop-blur-3xl rounded-[40px] shadow-2xl p-6 sm:p-8 border border-white/50 overflow-hidden">
+            <div className="w-[320px] sm:w-[360px] h-[440px] rounded-3xl bg-gradient-to-b from-cyan-100 via-white to-blue-100 flex items-center justify-center p-4 overflow-hidden">
+              <motion.img
+                src="/images/hero/hero.png"
+                alt="Alex Pure RO Water Purifier"
+                animate={{ y: [0, -10, 0] }}
+                transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
+                className="w-full h-full object-contain drop-shadow-xl"
+              />
             </div>
           </div>
         </motion.div>
