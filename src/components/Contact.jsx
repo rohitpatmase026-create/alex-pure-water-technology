@@ -65,7 +65,7 @@ function Contact() {
               <div>
                 <h3 className="font-bold text-xl">Email</h3>
                 <p className="text-gray-600">
-                  info@alexpure.com
+                  alexpure026@gmail.com
                 </p>
               </div>
             </div>
